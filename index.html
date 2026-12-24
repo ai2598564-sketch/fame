@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fame albums</title>
+<meta name="claude:search" content="A music website that tells one career as six album sleeves, from the group days to the 90s. Visitors scroll through full-colour bands, read each song list, open the playlist on YouTube Music and press a sleeve to slide its record out. Lilac, orange and cobalt, with illustrated 1970s-style cover art. Also a discography or album gallery.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Shrikhand&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="rosette" id="rosette" aria-hidden="true"></div>
+  <div class="intro">
+    <h1>Fame</h1>
+    <p>The records, and the life around them: the group, the gowns, the garden, the wedding, the baby and the 90s.</p>
+    <a class="button" href="#before-i-go">Start with the first record</a>
+  </div>
+</header>
+
+<nav aria-label="Albums"><div class="scroll" id="album-links"></div></nav>
+
+<main>
+  <div id="albums"></div>
+  <section class="more" id="more">
+    <h2>More records</h2>
+    <ul id="more-records"></ul>
+  </section>
+</main>
+
+<footer>
+  <p class="name">Fame</p>
+  <p>Press any sleeve to play with its record.</p>
+  <a href="#top">Back to the top</a>
+</footer>
+
+<script src="albums.js"></script>
+<script src="art.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
